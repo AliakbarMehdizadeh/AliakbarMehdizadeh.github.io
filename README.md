@@ -24,6 +24,6 @@ A single static page with no build step, served by GitHub Pages from the root of
 
 - **New paper or talk:** copy an existing `<li>` in the Publications or Talks section of `index.html` and edit it. If it is a paper, also add a `ScholarlyArticle` entry to the JSON-LD block in the `<head>`.
 - **Update the CV:** replace `Mehdizadeh_CV.pdf` with a new PDF of the same name. Its LaTeX source is `CV_Mehdizadeh_Website.tex` in the CV_Letter folder; this public copy leaves out the phone number.
-- **Research figures:** each project in Research shows one figure from its paper, saved as a WebP 1600 pixels wide in `assets/research/`. Give the `<img>` the file's width and height, and keep the alt text and caption in step with the figure.
+- **Research figures:** each project in Research shows one figure from its paper, saved as a WebP 1600 pixels wide in `assets/research/`. Take figures from the latest version of each paper (the PDFs in Box, `PHD/JOBS/PDFPapers`), not from older arXiv versions. Give the `<img>` the file's width and height, and keep the alt text and caption in step with the figure.
 - **Change the photo:** replace `assets/photo.jpg` with another square image (at least 600 pixels, metadata removed). The page and the JSON-LD `Person` entry both point to it.
 - **After any edit:** update the date in `sitemap.xml` (`<lastmod>`), in the JSON-LD (`dateModified`), and in the footer.
